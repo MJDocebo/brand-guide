@@ -1,0 +1,39 @@
+Dusk Bloom
+rgb(239, 123, 187)
+#EF7BBB
+(dark)
+rgb(203, 108, 162)
+#CB6CA2
+
+Neon Dream
+rgb(89, 229, 125)
+#59E57D
+(dark)
+rgb(77, 188, 108)
+#4DBC6C
+
+Dandelion Puff
+rgb(227, 236, 144)
+#E3EC90
+(dark)
+rgb(169, 175, 114)
+#A9AF72
+
+White
+rgb(245, 245, 242)
+#F5F5F2
+
+Gray
+(light)
+rgb(230, 230, 228)
+#E6E6E4
+(med)
+rgb(171, 172, 173)
+#ABACAD
+(dark)
+rgb(112, 116, 128)
+#707480
+
+Black
+rgb(36, 37, 47)
+#24252F

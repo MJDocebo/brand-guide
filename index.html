@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light">
+    <title>MJ Branding Guidlines</title>
+    <!-- Import TailwindCSS using Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom script for configuring custom fonts in Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Figtree', 'sans-serif'],
+                        code: ['"Google Sans Code"', 'monospace']
+                    },
+                },
+            },
+        };
+    </script>
+    <!-- Import Google Fonts (Figtree and 'Google Sans Code') -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body class="font-sans bg-[#F5F5F2] dark:bg-[#24252F] flex flex-col min-h-screen text-[#24252F] dark:text-[#F5F5F2]">
+    <header>
+        <section id="title-header"
+            class="flex flex-col bg-[#EF7BBB] dark:bg-[#CB6CA2]">
+            <h1 class="mx-auto text-6xl lg:text-8xl font-extrabold py-10">Branding Guidelines</h1>
+            <nav class="mx-auto text-lg lg:text-xl font-semibold pb-5">
+                <ul class="flex flex-row gap-10">
+                    <li><a href="#colors" class="hover:text-[#59E57D]">colors</a></li>
+                    <li><a href="#fonts" class="hover:text-[#59E57D]">fonts</a></li>
+                    <li><a href="#text-styles" class="hover:text-[#59E57D]">text styles</a></li>
+                </ul>
+            </nav>
+        </section>
+    </header>
+    <main class="w-full max-w-xl lg:max-w-4xl mx-auto flex-grow px-4 py-6 lg:p-10">
+        <section id="colors">
+            <h2 class="text-5xl lg:text-6xl font-bold pb-6">Colors</h2>
+            <h3 class="text-2xl lg:text-3xl font-bold pb-6">Primary Colors</h3>
+            <div class="colors-container flex flex-wrap">
+                <div id="bubblegum"
+                    class="color-card min-h-80 basis-[calc(50%-1rem)] lg:basis-[calc(100%/3-1.5rem)] flex flex-col gap-2 mr-4 mb-4 lg:mr-6 lg:mb-6 border border-[#ABACAD] rounded-3xl p-4 bg-[#E6E6E4] dark:bg-[#707480] shadow-md">
+                    <div class="color-box bg-[#EF7BBB] w-full h-full rounded-2xl shadow-md"></div>
+                    <h4 class="color-name text-2xl font-semibold pl-1 pb-2">Bubblegum</h3>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>rgb(239,
+                                123, 187)</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="opacity-0 transition-opacity group-hover:opacity-100"
+                                viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>#EF7BBB</span><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="opacity-0 transition-opacity group-hover:opacity-100" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                </div>
+
+                <div id="neon-dream"
+                    class="color-card min-h-80 basis-[calc(50%-1rem)] lg:basis-[calc(100%/3-1.5rem)] flex flex-col gap-2 mr-4 mb-4 lg:mr-6 lg:mb-6 border border-[#ABACAD] rounded-3xl p-4 bg-[#E6E6E4] dark:bg-[#707480] shadow-md">
+                    <div class="color-box bg-[#59E57D] w-full h-full rounded-2xl shadow-md"></div>
+                    <h3 class="color-name text-2xl font-semibold pl-1 pb-2">Neon Dream</h3>
+                    <button
+                        class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>rgb(89,
+                            229, 125)</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                            fill="currentColor" class="opacity-0 transition-opacity group-hover:opacity-100"
+                            viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                        </svg>
+                    </button>
+                    <button
+                        class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>#59E57D</span><svg
+                            xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="opacity-0 transition-opacity group-hover:opacity-100" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div id="dandelion-puff"
+                    class="color-card min-h-80 basis-[calc(50%-1rem)] lg:basis-[calc(100%/3-1.5rem)] flex flex-col gap-2 mr-4 mb-4 lg:mr-6 lg:mb-6 border border-[#ABACAD] rounded-3xl p-4 bg-[#E6E6E4] dark:bg-[#707480] shadow-md">
+                    <div class="color-box bg-[#E3EC90] w-full h-full rounded-2xl shadow-md"></div>
+                    <h3 class="color-name text-2xl font-semibold pl-1 pb-2">Dandelion Puff</h3>
+                    <button
+                        class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>rgb(227,
+                            236, 144)</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                            fill="currentColor" class="opacity-0 transition-opacity group-hover:opacity-100"
+                            viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                        </svg>
+                    </button>
+                    <button
+                        class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>#E3EC90</span><svg
+                            xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="opacity-0 transition-opacity group-hover:opacity-100" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                        </svg>
+                    </button>
+                </div>
+                </div>
+
+
+                <h3 class="text-2xl lg:text-3xl font-bold pb-6">Secondary Colors</h3>
+                <div class="colors-container flex flex-wrap">
+                    <div id="dusk-bloom"
+                        class="color-card min-h-80 basis-[calc(50%-1rem)] lg:basis-[calc(100%/3-1.5rem)] flex flex-col gap-2 mr-4 mb-4 lg:mr-6 lg:mb-6 border border-[#ABACAD] rounded-3xl p-4 bg-[#E6E6E4] dark:bg-[#707480] shadow-md">
+                        <div class="color-box bg-[#CB6CA2] w-full h-full rounded-2xl shadow-md"></div>
+                        <h3 class="color-name text-2xl font-semibold pl-1 pb-2">Dusk Bloom</h3>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>rgb(203,
+                                108, 162)</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="opacity-0 transition-opacity group-hover:opacity-100"
+                                viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>#CB6CA2</span><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="opacity-0 transition-opacity group-hover:opacity-100" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div id="lawn-party"
+                        class="color-card min-h-80 basis-[calc(50%-1rem)] lg:basis-[calc(100%/3-1.5rem)] flex flex-col gap-2 mr-4 mb-4 lg:mr-6 lg:mb-6 border border-[#ABACAD] rounded-3xl p-4 bg-[#E6E6E4] dark:bg-[#707480] shadow-md">
+                        <div class="color-box bg-[#4DBC6C] w-full h-full rounded-2xl shadow-md"></div>
+                        <h3 class="color-name text-2xl font-semibold pl-1 pb-2">Lawn Party</h3>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>rgb(77,
+                                188, 108)</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="opacity-0 transition-opacity group-hover:opacity-100"
+                                viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>#4DBC6C</span><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="opacity-0 transition-opacity group-hover:opacity-100" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div id="vintage-gold"
+                        class="color-card min-h-80 basis-[calc(50%-1rem)] lg:basis-[calc(100%/3-1.5rem)] flex flex-col gap-2 mr-4 mb-4 lg:mr-6 lg:mb-6 border border-[#ABACAD] rounded-3xl p-4 bg-[#E6E6E4] dark:bg-[#707480] shadow-md">
+                        <div class="color-box bg-[#A9AF72] w-full h-full rounded-2xl shadow-md"></div>
+                        <h3 class="color-name text-2xl font-semibold pl-1 pb-2">Vintage Gold</h3>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>rgb(169,
+                                175, 114)</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="opacity-0 transition-opacity group-hover:opacity-100"
+                                viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>#A9AF72</span><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="opacity-0 transition-opacity group-hover:opacity-100" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl lg:text-3xl font-bold pb-6">Grays</h3>
+                <div class="colors-container flex flex-wrap">
+                    <div id="white"
+                        class="color-card min-h-80 basis-[calc(50%-1rem)] lg:basis-[calc(100%/3-1.5rem)] flex flex-col gap-2 mr-4 mb-4 lg:mr-6 lg:mb-6 border border-[#ABACAD] rounded-3xl p-4 bg-[#E6E6E4] dark:bg-[#707480] shadow-md">
+                        <div class="color-box bg-[#F5F5F2] w-full h-full rounded-2xl shadow-md"></div>
+                        <h3 class="color-name text-2xl font-semibold pl-1 pb-2">White</h3>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>rgb(245, 245, 242)</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="opacity-0 transition-opacity group-hover:opacity-100"
+                                viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>#F5F5F2</span><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="opacity-0 transition-opacity group-hover:opacity-100" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div id="light-gray"
+                        class="color-card min-h-80 basis-[calc(50%-1rem)] lg:basis-[calc(100%/3-1.5rem)] flex flex-col gap-2 mr-4 mb-4 lg:mr-6 lg:mb-6 border border-[#ABACAD] rounded-3xl p-4 bg-[#E6E6E4] dark:bg-[#707480] shadow-md">
+                        <div class="color-box bg-[#E6E6E4] w-full h-full rounded-2xl shadow-md"></div>
+                        <h3 class="color-name text-2xl font-semibold pl-1 pb-2">Light Gray</h3>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>rgb(230, 230, 228)</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="opacity-0 transition-opacity group-hover:opacity-100"
+                                viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>#E6E6E4</span><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="opacity-0 transition-opacity group-hover:opacity-100" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div id="medium-gray"
+                        class="color-card min-h-80 basis-[calc(50%-1rem)] lg:basis-[calc(100%/3-1.5rem)] flex flex-col gap-2 mr-4 mb-4 lg:mr-6 lg:mb-6 border border-[#ABACAD] rounded-3xl p-4 bg-[#E6E6E4] dark:bg-[#707480] shadow-md">
+                        <div class="color-box bg-[#ABACAD] w-full h-full rounded-2xl shadow-md"></div>
+                        <h3 class="color-name text-2xl font-semibold pl-1 pb-2">Medium Gray</h3>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>rgb(171, 172, 173)</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="opacity-0 transition-opacity group-hover:opacity-100"
+                                viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>#ABACAD</span><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="opacity-0 transition-opacity group-hover:opacity-100" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div id="dark-gray"
+                        class="color-card min-h-80 basis-[calc(50%-1rem)] lg:basis-[calc(100%/3-1.5rem)] flex flex-col gap-2 mr-4 mb-4 lg:mr-6 lg:mb-6 border border-[#ABACAD] rounded-3xl p-4 bg-[#E6E6E4] dark:bg-[#707480] shadow-md">
+                        <div class="color-box bg-[#707480] w-full h-full rounded-2xl shadow-md"></div>
+                        <h3 class="color-name text-2xl font-semibold pl-1 pb-2">Dark Gray</h3>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>rgb(112, 116, 128)</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="opacity-0 transition-opacity group-hover:opacity-100"
+                                viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>#707480</span><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="opacity-0 transition-opacity group-hover:opacity-100" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div id="black"
+                        class="color-card min-h-80 basis-[calc(50%-1rem)] lg:basis-[calc(100%/3-1.5rem)] flex flex-col gap-2 mr-4 mb-4 lg:mr-6 lg:mb-6 border border-[#ABACAD] rounded-3xl p-4 bg-[#E6E6E4] dark:bg-[#707480] shadow-md">
+                        <div class="color-box bg-[#24252F] w-full h-full rounded-2xl shadow-md"></div>
+                        <h3 class="color-name text-2xl font-semibold pl-1 pb-2">Black</h3>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>rgb(36, 37, 47)</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="opacity-0 transition-opacity group-hover:opacity-100"
+                                viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                        <button
+                            class="color-rgb group flex w-full items-center justify-between rounded-md p-1 font-code text-left transition-colors hover:bg-[#24252F]/10 dark:hover:bg-[#F5F5F2]/10"><span>#24252F</span><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="opacity-0 transition-opacity group-hover:opacity-100" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2Zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6ZM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2Z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
